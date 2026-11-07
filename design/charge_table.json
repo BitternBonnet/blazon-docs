@@ -5,7 +5,8 @@
         "SpecifyTincture": true,
         "SupportQuantities": false,
         "Value": -1,
-        "NoArticle": true
+        "NoArticle": true,
+        "PatternSyntax": true
     },
     {
         "DisplayName": "Lozengy",
@@ -13,7 +14,8 @@
         "SpecifyTincture": true,
         "SupportQuantities": false,
         "Value": -1,
-        "NoArticle": true
+        "NoArticle": true,
+        "PatternSyntax": true
     },
     {
         "DisplayName": "Roundel",
@@ -400,7 +402,8 @@
         "SpecifyTincture": true,
         "SupportQuantities": false,
         "Value": 1000,
-        "NoArticle": true
+        "NoArticle": true,
+        "PatternSyntax": true
     },
     {
         "DisplayName": "Fusily",
@@ -408,6 +411,7 @@
         "SpecifyTincture": true,
         "SupportQuantities": false,
         "Value": 1000,
-        "NoArticle": true
+        "NoArticle": true,
+        "PatternSyntax": true
     }
 ]

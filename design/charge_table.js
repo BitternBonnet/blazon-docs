@@ -58,6 +58,7 @@ for(var i = 0; i < numRows; i++) {
                 <div class="options">
                     <p><span>Specify Charge Tincture: </span>${rowData.SpecifyTincture ? "Yes" : "No"}</p>
                     <p><span>Supported Quantities: </span>${rowData.SupportQuantities ? "1-3" : "1"}</p>
+                    <p><span>Use Pattern Format: </span>${rowData.PatternSyntax ? "Yes" : "No"}</p>
                 </div>
                 <div class="value">
                     <p><span>Integer: </span>${rowData.Value}</p>
@@ -85,6 +86,7 @@ newelem.innerHTML += `<div id="quarterly_of_eight"  class="row">
                         Metals = 0, Colors = 1. The field wil be completely covered and the specified field tincture will be
                         irrelevant from a visual standpoint.</p>
                     <p><span>Supported Quantities: </span>1</p>
+                    <p><span>Use Pattern Format: </span>Yes</p>
                 </div>
                 <div class="value">
                     <p><span>Integer: </span>0-255</p>
