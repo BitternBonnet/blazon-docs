@@ -8,14 +8,76 @@
     <link rel="stylesheet" href="/blazon-docs/styles/reset.css">
     <link rel="stylesheet" href="/blazon-docs/styles/blazon.css">
     <link rel="shortcut icon" href="/blazon-docs/favicon.ico" />
-    <link rel="stylesheet" href="/blazon-docs/styles/web-fonts/deutschgothic_normal_macroman/stylesheet.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="/blazon-docs/styles/web-fonts/deutschgothic_normal_macroman/stylesheet.css"
+        type="text/css" charset="utf-8" />
 </head>
+
 <body>
     <script id="replace_with_navbar" src="/blazon-docs/common/nav.js"></script>
-    <script id="replace_with_breadcrumb" src="/blazon-docs/common/breadcrumb.js" async type="module" data-pretty-title="Rendering Options"></script>
+    <script id="replace_with_breadcrumb" src="/blazon-docs/common/breadcrumb.js" async type="module"
+        data-pretty-title="Rendering Options"></script>
 
     <div id="page-content">
-        Add Page Content Here
+        <h3>Output Config Files</h3>
+        <p>The output for blazon files is very configurable! In addition to various 
+            <a href="/blazon-docs/rendering/index.html">
+                cli shortcuts</a> to modify your
+            program's outputs, detailed control can be obtained by creating your own output config json file. Blazon
+            comes pre-loaded with defaults, found
+            <a href="https://github.com/BitternBonnet/blazon-language/blob/master/blazon_language/presets/default_output_config.json">
+                here</a>
+            . If you are planning to create a custom output config, this is a good starting point to get the general 
+            structure down. Below are explanations of each parameter.
+        </p>
+
+        <h3>Modifying the Config: Pseudocode</h3>
+        <h4>"output-destination"</h4>
+        <p>Default value is false to indicate that the file should be saved to CWD. Can be overridden with a filepath of your choice.</p>
+        <h4>"output-to-console"</h4>
+        <p>If true, outputs the pseudocode to the console.</p>
+        <h4>"output-to-file"</h4>
+        <p>If true, outputs the pseudocode to a file.</p>
+
+        <h3>Modifying the Config: Images</h3>
+        <h4>"w"</h4>
+        <p>The width of the background in pixels.</p>
+        <h4>"h"</h4>
+        <p>The height of the background in pixels.</p>
+        <h4>"background-path"</h4>
+        <p>Directory containing the background to use. Uses "builtins" by default but can be overridden with a filepath of your choice.</p>
+        <h4>"background"</h4>
+        <p>Name of the background to use, including filepath.</p>
+        <h4>"crest-scale-width"</h4>
+        <p>Size of each coat of arms on the page</p>
+        <h4>"printboxes"</h4>
+        <p>Think of these as textboxes or printable regions on the background where coats of arms can be placed. Coats of arms will be spaced apart by "kerning" pixels, starting from the left of the printbox and working right. If there is no more room on the line, a new line will be added "line-spacing" pixels below the last line. When a printbox is full, the next one will be started. If all the printboxes on the page are filled, a new page is added.</p>
+        <p>In the default config, there are two printboxes; the first represents the left page and the second represents the right page.</p>
+        <h4>"randomize-shapes"</h4>
+        <p>If true, will use a random assortment of all available shapes.</p>
+        <h4>"shapes"</h4>
+        <p>Used if "randomize-shapes" is false. Shapes in this list are cycled through as coats of arms are printed. By default, only the "heater" shape is used. Shapes can be included in the list more than once, eg ["heater", "heater", "rect"] with a five-instruction program will print two heaters, a rectangle, then two heaters again.</p>
+        <p>Shapes available: "heater", "rect", "banner", "shield", "pennant"</p>
+        <h4>"page-overlay"</h4>
+        <p>Overlays the whole page with a "foreground" that the backround and coats of arms can be seen through in any transparent or translucent areas. In the example, this is used to apply a paper-like texture.</p>
+        <h4>"image-overlay"</h4>
+        <p>Like the page overlay but for a single image</h3>
+        <h4>"image-outline-width"</h4>
+        <p>Stroke weight in pixels to outline each coat of arms with. Can be set to 0 for no outline.</p>
+        <h4>"image-outline-tincture"</h4>
+        <p>"Stroke color to outline each coat of arms with. Sable by default but any of the tinctures are legal values here.</p>
+        <h4>"preserve-individual-images"</h4>
+        <p>False by default. If true, will not delete the intermediate renders of individual coats of arms. Helpful to set to true if you are planning to isolate individual coats of arms and arrange them on a background by some more sophisticated method.</p>
+        
+        <h3>Modifying the Config: Program</h3>
+        <p>More info
+            <a href="/blazon-docs/rendering/index.html">
+                here</a>.
+        </p>
+        <h4>"debug"</h4>
+        <p>If set to true, will always use debug mode.</p>
+        <h4>"step-thru"</h4>
+        <p>If set to true, will always use step-through mode.</p>
     </div>
 </body>
+
 </html>

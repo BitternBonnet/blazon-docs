@@ -526,3 +526,15 @@ strong {
 .demo-division span {
     font-style: italic;
 }
+
+.code-sample {
+    background-color: #a27f66;
+    padding: 5px;
+    margin: 5px;
+    margin-left: 20px;
+    width: fit-content;
+}
+
+h5 {
+    margin-top: 20px;
+}
